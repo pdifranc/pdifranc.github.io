@@ -20,6 +20,12 @@ Production ML teams often struggle to trace the full lineage of a model back to 
 
 **Full text [here](https://aws.amazon.com/blogs/machine-learning/end-to-end-lineage-with-dvc-and-amazon-sagemaker-ai-mlflow-apps/), and GitHub repository [here](https://github.com/aws-samples/sample-amazon-sagemaker-mlflow-dvc-lineage)**
 
+## Webinar
+
+I joined the DVC team for a webinar on the record-level lineage pattern from this post, including how DVC, Amazon SageMaker AI, and MLflow work together to trace a model back to the individual records used to train it.
+
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/jGCdTopg95c" title="Record-Level ML Lineage with Amazon SageMaker AI, MLflow and DVC" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ![Architecture: DVC versions datasets in Amazon S3 while SageMaker AI runs processing and training jobs; every MLflow run logs the DVC Git commit hash, tying the model in the MLflow registry back to the exact data version that produced it](/images/posts/dvc-sagemaker-mlflow-lineage/architecture.png)
 
 We walk through two deployable patterns you can run end-to-end in your own AWS account: a foundational **dataset-level lineage** pattern, where every MLflow run logs the DVC commit hash (`data_git_commit_id`) that points to the exact versioned dataset in Amazon S3; and a **record-level lineage** pattern for regulated environments (healthcare, financial services, GDPR opt-out scenarios) that adds manifests and a consent registry so you can answer questions like *"which models were trained on patient X's data?"* instantly from MLflow artifacts. The result is a clean separation of concerns — DVC owns data-to-training lineage, MLflow owns training-to-deployment lineage, and the Git commit hash ties them together.
