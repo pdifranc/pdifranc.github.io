@@ -15,19 +15,17 @@ hide_title: true
   <div class="hero-content">
     <p class="hero-greeting">Hi, I'm</p>
     <h1 class="hero-name">Paolo Di Francesco</h1>
-    <p class="hero-tagline">
-      <span class="typewriter" id="typewriter"></span><span class="typewriter-cursor">|</span>
-    </p>
+    <p class="hero-tagline">I make open-source ML tools work in production on AWS.</p>
     <div class="hero-cta">
-      <a href="/experience/" class="btn btn--primary btn--large">My Experience</a>
-      <a href="/posts/" class="btn btn--outline btn--large">Read My Writing</a>
+      <a href="/opensource/" class="btn btn--primary btn--large">See my open-source work</a>
+      <a href="#get-in-touch" class="btn btn--outline btn--large">Invite me to speak</a>
     </div>
   </div>
 </div>
 
-I like open-source ML tools, and I like them working where the work actually happens. Most of what I've built as a Senior Solutions Architect at [AWS](https://aws.amazon.com/) in Vienna comes from that: getting [MLflow](https://github.com/mlflow/mlflow) and [DVC](https://dvc.org/) to run properly on Amazon SageMaker, with the access control, lineage, and versioning production demands.
+Open-source MLflow had no access control, and enterprises needed it. So I [built it on AWS-native services](/posts/2023/05/secure-mlflow-aws) and [contributed the client-side SigV4 signing upstream](https://github.com/mlflow/mlflow/pull/7044) to MLflow. The SageMaker service team picked up the thread: the SigV4 work led to the [sagemaker-mlflow plugin](https://github.com/aws/sagemaker-mlflow) that handles authentication in managed MLflow today, and I ended up in the design discussions for what became [managed MLflow on SageMaker AI](https://docs.aws.amazon.com/sagemaker/latest/dg/mlflow.html).
 
-One went further than expected. Open-source MLflow had no access control and enterprises needed it, so I [built it on AWS-native services](/posts/2023/05/secure-mlflow-aws) and [contributed the client-side SigV4 signing upstream](https://github.com/mlflow/mlflow/pull/7044) to MLflow. The SageMaker service team picked up the thread: the SigV4 work led to the [sagemaker-mlflow plugin](https://github.com/aws/sagemaker-mlflow) that handles authentication in managed MLflow today, and I ended up in the design discussions for what became [managed MLflow on SageMaker AI](https://docs.aws.amazon.com/sagemaker/latest/dg/mlflow.html).
+Most of what I've built as a Senior Solutions Architect at [AWS](https://aws.amazon.com/) in Vienna starts the same way, with a customer problem: getting [MLflow](https://github.com/mlflow/mlflow) and [DVC](https://dvc.org/) to run properly on Amazon SageMaker, with the access control, lineage, and versioning production demands.
 
 These days the same instinct points at **agentic AI**: my current project is a [re-imagined developer portal](/experience/) — describe your application, and an agent bootstraps the infrastructure to best practices.
 

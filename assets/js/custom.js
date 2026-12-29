@@ -25,51 +25,6 @@
   });
 })();
 
-// Typewriter effect
-(function() {
-  var el = document.getElementById('typewriter');
-  if (!el) return;
-
-  var roles = [
-    'Senior Solutions Architect at AWS',
-    'MLOps & Generative AI',
-    'MLflow Contributor',
-    'Speaker & Lecturer',
-    'Agentic AI Enthusiast'
-  ];
-
-  // Respect reduced-motion preference: show static text, no animation
-  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
-  if (reduceMotion && reduceMotion.matches) {
-    el.textContent = roles[0];
-    return;
-  }
-
-  var roleIdx = 0, charIdx = 0, deleting = false;
-
-  function tick() {
-    var current = roles[roleIdx];
-    el.textContent = current.substring(0, charIdx);
-
-    if (!deleting) {
-      charIdx++;
-      if (charIdx > current.length) {
-        setTimeout(function() { deleting = true; tick(); }, 2000);
-        return;
-      }
-    } else {
-      charIdx--;
-      if (charIdx < 0) {
-        deleting = false;
-        charIdx = 0;
-        roleIdx = (roleIdx + 1) % roles.length;
-      }
-    }
-    setTimeout(tick, deleting ? 30 : 60);
-  }
-  tick();
-})();
-
 // Scroll-triggered fade-in
 (function() {
   var targets = document.querySelectorAll('.page__content > p, .page__content > h2, .page__content > ul, .page__content > ol, .archive__item');

@@ -310,16 +310,6 @@
   .hero-tagline { font-size: 1.05em; }
 }
 
-.typewriter-cursor {
-  animation: blink 1s step-end infinite;
-  color: var(--accent);
-  font-weight: 300;
-}
-
-@keyframes blink {
-  50% { opacity: 0; }
-}
-
 .hero-cta {
   display: flex;
   gap: 1em;
@@ -954,11 +944,6 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
-  }
-
-  .typewriter-cursor {
-    animation: none;
-    opacity: 0;
   }
 
   .fade-in {
