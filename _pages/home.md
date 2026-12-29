@@ -12,7 +12,7 @@ hide_title: true
   <div class="hero-content">
     <p class="hero-greeting">Hi, I'm</p>
     <h1 class="hero-name">Paolo Di Francesco</h1>
-    <p class="hero-tagline">I like open-source ML tools, and helping people run them on AWS.</p>
+    <p class="hero-tagline">I help companies get machine learning into production, and fix the open-source tools when they get in the way.</p>
     <div class="hero-cta">
       <a href="/opensource/" class="btn btn--primary btn--large">See my open-source work</a>
       <a href="#get-in-touch" class="btn btn--outline btn--large">Get in touch</a>
