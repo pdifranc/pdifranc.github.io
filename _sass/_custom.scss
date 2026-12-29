@@ -1047,3 +1047,8 @@
     margin: 0 0 0.75em;
   }
 }
+
+/* Keep the job title on one line next to the photo on phones */
+@media (min-width: 375px) and (max-width: 924px) {
+  .author__bio { white-space: nowrap; }
+}
