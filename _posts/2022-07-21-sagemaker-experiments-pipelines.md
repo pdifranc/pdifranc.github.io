@@ -11,12 +11,17 @@ tags:
   - mlops
   - pipelines
   - experiments
+article_url: "https://aws.amazon.com/blogs/machine-learning/organize-your-machine-learning-journey-with-amazon-sagemaker-experiments-and-amazon-sagemaker-pipelines/"
+code_url: "https://github.com/aws-samples/sagemaker-experiments-and-pipelines"
+blurb: "SageMaker Experiments has since been superseded by managed MLflow. The principle is unchanged: every pipeline execution tracked automatically, no tracking left to discipline."
 ---
 The process of building a machine learning (ML) model is iterative until you find the candidate model that is performing well and is ready to be deployed. As data scientists iterate through that process, they need a reliable method to easily track experiments to understand how each model version was built and how it performed.
 
 <!--more-->
 
-**Full text [here](https://aws.amazon.com/blogs/machine-learning/organize-your-machine-learning-journey-with-amazon-sagemaker-experiments-and-amazon-sagemaker-pipelines/), and GitHub repository [here](https://github.com/aws-samples/sagemaker-experiments-and-pipelines)**
+[Read the full post on the AWS Machine Learning Blog]({{ page.article_url }}){: .btn .btn--primary}
+[Code on GitHub]({{ page.code_url }}){: .btn .btn--outline}
+{: .post-links}
 
 ![SageMaker Pipelines execution graph in SageMaker Studio with three steps — ca-housing-preprocessing, HPTuning, and CreateTopModel — each tracked automatically as a trial component in SageMaker Experiments](/images/posts/sagemaker-experiments-pipelines/pipeline-execution.jpg)
 

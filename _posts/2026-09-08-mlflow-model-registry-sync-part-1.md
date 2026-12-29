@@ -12,12 +12,17 @@ tags:
   - model-registry
   - governance
   - mlops
+article_url: "https://aws.amazon.com/blogs/machine-learning/govern-models-with-mlflow-and-amazon-sagemaker-ai-model-registry-sync-part-1/"
+code_url: "https://github.com/aws-samples/genai-ml-platform-examples/tree/main/operations/sagemaker-mlflow-model-registry-goverance"
+blurb: "Data scientists want to live in MLflow; governance wants one registry it can audit. This is the guide I wanted to hand customers on day one."
 ---
 Data scientists track dozens of candidate runs in MLflow, while governance officers need one authoritative registry to validate, approve, and audit the models that reach production. Managed MLflow on Amazon SageMaker AI now closes that gap: every model registered in MLflow syncs into the SageMaker AI Model Registry together with its training metrics, evaluation results, inference specification, and lineage — and lifecycle promotion is driven from MLflow itself. In this first of two posts, we introduce how automatic model registration works and walk through a single-account setup where IAM guardrails separate the data scientist from the governance officer.
 
 <!--more-->
 
-**Full text [here](https://aws.amazon.com/blogs/machine-learning/govern-models-with-mlflow-and-amazon-sagemaker-ai-model-registry-sync-part-1/), and GitHub repository [here](https://github.com/aws-samples/genai-ml-platform-examples/tree/main/operations/sagemaker-mlflow-model-registry-goverance)**
+[Read the full post on the AWS Machine Learning Blog]({{ page.article_url }}){: .btn .btn--primary}
+[Code on GitHub]({{ page.code_url }}){: .btn .btn--outline}
+{: .post-links}
 
 ![Architecture: in a single AWS account, a data scientist logs a model, inference spec, and evaluation metrics to a managed MLflow app with Model Registry sync on; the sync creates the Model Package Group and version in the SageMaker AI Model Registry; an IAM condition key gate lets the data scientist promote to staging only, while the governance officer promotes to production and an ML engineer deploys via CI/CD](/images/posts/mlflow-model-registry-sync/single-account.png)
 

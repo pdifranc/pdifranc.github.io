@@ -10,6 +10,7 @@ tags:
   - mlflow
   - sagemaker
   - mlops
+summary: "Running MLflow with Amazon SageMaker, at the first AWS Vienna Meetup, which I organized and hosted."
 ---
 
 Organized and hosted the first AWS Vienna Meetup at the AWS Vienna office, presenting on MLflow integration with Amazon SageMaker and open-source ML tooling on AWS. The event reached full capacity with 35 attendees.

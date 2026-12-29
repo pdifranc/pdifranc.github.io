@@ -39,6 +39,12 @@ function updateNav() {
       // Move the item to the visible list
       $hlinks.children().first().appendTo($vlinks);
       breaks.pop();
+
+      // One resize can free space for several items
+      if(breaks.length > 0) {
+        updateNav();
+        return;
+      }
     }
 
     // Hide the dropdown btn if hidden list is empty

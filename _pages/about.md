@@ -27,7 +27,7 @@ Open-source MLflow had no access control, and enterprises needed it. So I [built
 
 Most of what I've built as a Senior Solutions Architect at [AWS](https://aws.amazon.com/) in Vienna starts the same way, with a customer problem: getting [MLflow](https://github.com/mlflow/mlflow) and [DVC](https://dvc.org/) to run properly on Amazon SageMaker, with the access control, lineage, and versioning production demands.
 
-These days the same instinct points at **agentic AI**: my current project is a [re-imagined developer portal](/experience/) — describe your application, and an agent bootstraps the infrastructure to best practices.
+These days the same instinct points at **agentic AI**: my current project is a [re-imagined developer portal](/opensource/#current-project-agentic-developer-portal) — describe your application, and an agent bootstraps the infrastructure to best practices.
 
 <div class="focus-grid">
   <div class="focus-card">
@@ -50,11 +50,16 @@ These days the same instinct points at **agentic AI**: my current project is a [
   </div>
 </div>
 
-## Open Source
+## Latest
 
-Merged pull requests in [MLflow](https://github.com/mlflow/mlflow) (SigV4 authentication, SageMaker container builds) and the [SageMaker Python SDK](https://github.com/aws/sagemaker-python-sdk), plus two public workshops delivered to thousands of customers. Every one of them started as a real problem in a customer engagement.
-
-<a href="/opensource/" class="btn btn--primary">Contributions &amp; workshops &rarr;</a>
+{% assign latest_posts = site.posts | slice: 0, 2 %}
+{% assign latest_talk = site.talks | sort: "date" | reverse | slice: 0, 1 %}
+{% assign latest = latest_posts | concat: latest_talk | sort: "date" | reverse %}
+<ul class="latest-list">
+  {% for item in latest %}
+  <li><span class="latest-list__meta">{% if item.collection == "talks" %}Talk{% else %}Post{% endif %} · {{ item.date | date: "%B %Y" }}</span> <a href="{{ item.article_url | default: item.url }}">{{ item.title }}</a></li>
+  {% endfor %}
+</ul>
 
 ## Background
 

@@ -25,7 +25,7 @@ excerpt: "Technical writing on MLOps, Generative AI, SageMaker, and cloud archit
     {% capture written_year %}{{ year }}{% endcapture %}
   {% endif %}
   <div class="filterable-item" data-tags="{{ post.tags | join: ',' }}">
-    {% include archive-single.html %}
+    {% include post-item.html %}
   </div>
 {% endfor %}
 </div>

@@ -12,12 +12,17 @@ tags:
   - dvc
   - mlops
   - lineage
+article_url: "https://aws.amazon.com/blogs/machine-learning/end-to-end-lineage-with-dvc-and-amazon-sagemaker-ai-mlflow-apps/"
+code_url: "https://github.com/aws-samples/sample-amazon-sagemaker-mlflow-dvc-lineage"
+blurb: "Most MLOps failures aren't modeling problems. They're lineage, versioning, and access-control problems."
 ---
 Production ML teams often struggle to trace the full lineage of a model back to the exact data and code that trained it. In this post, we close that gap by combining DVC for data versioning, Amazon SageMaker AI for scalable processing and training, and Amazon SageMaker AI MLflow Apps for experiment tracking and model registry — turning multi-day audit investigations into a single query.
 
 <!--more-->
 
-**Full text [here](https://aws.amazon.com/blogs/machine-learning/end-to-end-lineage-with-dvc-and-amazon-sagemaker-ai-mlflow-apps/), and GitHub repository [here](https://github.com/aws-samples/sample-amazon-sagemaker-mlflow-dvc-lineage)**
+[Read the full post on the AWS Machine Learning Blog]({{ page.article_url }}){: .btn .btn--primary}
+[Code on GitHub]({{ page.code_url }}){: .btn .btn--outline}
+{: .post-links}
 
 ## Webinar
 

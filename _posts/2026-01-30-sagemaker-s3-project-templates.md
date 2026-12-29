@@ -11,12 +11,17 @@ tags:
   - mlops
   - modelops
   - cloudformation
+article_url: "https://aws.amazon.com/blogs/machine-learning/simplify-modelops-with-amazon-sagemaker-ai-projects-using-amazon-s3-based-templates/"
+code_url: "https://github.com/aws-samples/sagemaker-custom-project-templates/tree/main/s3_templates"
+blurb: "Service Catalog was the number-one friction point customers hit when customizing SageMaker Projects. S3-based templates remove that dependency, and they're what I now recommend by default."
 ---
 Managing ModelOps workflows can be complex and time-consuming. Amazon SageMaker AI Projects now offers an easier path with Amazon S3-based templates. With this new capability, you can store AWS CloudFormation templates directly in Amazon S3 and manage their entire lifecycle using familiar S3 features such as versioning, lifecycle policies, and cross-region replication.
 
 <!--more-->
 
-**Full text [here](https://aws.amazon.com/blogs/machine-learning/simplify-modelops-with-amazon-sagemaker-ai-projects-using-amazon-s3-based-templates/), and GitHub repository [here](https://github.com/aws-samples/sagemaker-custom-project-templates/tree/main/s3_templates)**
+[Read the full post on the AWS Machine Learning Blog]({{ page.article_url }}){: .btn .btn--primary}
+[Code on GitHub]({{ page.code_url }}){: .btn .btn--outline}
+{: .post-links}
 
 ![Architecture: a platform administrator authors SageMaker Project CloudFormation templates and uploads them to an Amazon S3 bucket with an S3 policy and CORS configuration; templates tagged with sagemaker:studio-visibility appear in SageMaker Projects inside SageMaker AI Studio, where data scientists select and deploy a project that provisions a Git repository, code pipeline, SageMaker pipeline, endpoint, and Lambda functions](/images/posts/sagemaker-s3-project-templates/architecture.png)
 

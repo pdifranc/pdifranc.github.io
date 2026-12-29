@@ -137,7 +137,7 @@ defaults:
     values:
       layout: single
       author_profile: true
-      read_time: true
+      read_time: false # posts are short summaries of articles published elsewhere
       comments: true
       related: true
   # _pages

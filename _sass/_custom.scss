@@ -240,6 +240,11 @@
   position: relative;
 }
 
+/* The hamburger also appears on wider screens when the links don't fit */
+.greedy-nav:has(> button:not(.hidden)) ~ .theme-toggle {
+  right: 56px;
+}
+
 /* ---------- Hero Section ---------- */
 .hero-section {
   background: var(--hero-gradient);
@@ -506,6 +511,61 @@
   .archive__item .archive__item-title {
     margin-top: 0;
   }
+}
+
+.item__meta {
+  margin: 0.2em 0 0.6em;
+  font-size: 0.8em;
+  color: var(--text-muted);
+}
+
+.item__text {
+  margin: 0;
+  font-size: 0.85em;
+}
+
+.item__links {
+  margin: 0.8em 0 0;
+  font-size: 0.8em;
+
+  a { margin-right: 1.2em; }
+}
+
+.item__badge {
+  display: inline-block;
+  margin-bottom: 0.7em;
+  padding: 0.2em 0.7em;
+  font-size: 0.7em;
+  font-weight: 600;
+  border-radius: 999px;
+  background: var(--accent-glow);
+  color: var(--accent);
+}
+
+.archive__item--highlight {
+  border: 2px solid var(--accent) !important;
+}
+
+/* Buttons at the top of a post summary */
+.post-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8em;
+}
+
+/* Latest posts and talk on the homepage */
+.page__content .latest-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li { margin-bottom: 0.9em; }
+}
+
+.latest-list__meta {
+  display: block;
+  font-size: 0.8em;
+  color: var(--text-muted);
 }
 
 /* ---------- Tags ---------- */

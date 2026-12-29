@@ -11,12 +11,17 @@ tags:
   - sagemaker
   - apigateway
   - cognito
+article_url: "https://aws.amazon.com/blogs/machine-learning/securing-mlflow-in-aws-fine-grained-access-control-with-aws-native-services/"
+code_url: "https://github.com/aws-samples/sagemaker-studio-mlflow-integration/"
+blurb: "Open-source MLflow has no access control out of the box. Here's how to add it with only AWS-native services, still relevant if you need to self-host."
 ---
 Open-source MLflow has no access control out of the box — anyone who can reach the tracking server can read and write everything. That's fine on a laptop and a problem in an enterprise. In this post, we show how to run MLflow on serverless AWS infrastructure and put real authentication in front of it using only native AWS services: IAM for SageMaker jobs and Studio users, Amazon Cognito for the UI.
 
 <!--more-->
 
-**Full text [here](https://aws.amazon.com/blogs/machine-learning/securing-mlflow-in-aws-fine-grained-access-control-with-aws-native-services/), and GitHub repository [here](https://github.com/aws-samples/sagemaker-studio-mlflow-integration/)**
+[Read the full post on the AWS Machine Learning Blog]({{ page.article_url }}){: .btn .btn--primary}
+[Code on GitHub]({{ page.code_url }}){: .btn .btn--outline}
+{: .post-links}
 
 ![Architecture: MLflow tracking server on serverless AWS infrastructure in a private subnet, exposed through Amazon API Gateway with IAM authentication for SageMaker jobs and Studio users, and Amazon Cognito authentication for UI access](/images/posts/secure-mlflow-aws/mlflow-architecture.png)
 

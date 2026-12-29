@@ -1,0 +1,21 @@
+{% comment %} Post in the Writing list: the title goes straight to the published article. {% endcomment %}
+{% assign article_site = "AWS Machine Learning Blog" %}
+{% if post.article_url contains "builder.aws.com" %}{% assign article_site = "AWS Builder Center" %}{% endif %}
+<div class="list__item">
+  <article class="archive__item{% if post.header.teaser %} archive__item--has-teaser{% endif %}" itemscope itemtype="http://schema.org/CreativeWork">
+    {% if post.header.teaser %}
+      <div class="archive__item-teaser archive__item-teaser--list">
+        <img src="{{ post.header.teaser | prepend: "/images/" }}" alt="" loading="lazy">
+      </div>
+    {% endif %}
+    <h2 class="archive__item-title" itemprop="headline"><a href="{{ post.article_url | default: post.url }}">{{ post.title }}</a></h2>
+    <p class="item__meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>{% if post.article_url %} · {{ article_site }}{% endif %}</p>
+    <p class="item__text" itemprop="description">{{ post.blurb | default: post.excerpt | strip_html | smartify }}</p>
+    {% if post.article_url %}
+    <p class="item__links">
+      {% if post.code_url %}<a href="{{ post.code_url }}">Code on GitHub<span class="sr-only"> for {{ post.title }}</span></a>{% endif %}
+      <a href="{{ post.url }}">Summary<span class="sr-only"> of {{ post.title }}</span></a>
+    </p>
+    {% endif %}
+  </article>
+</div>

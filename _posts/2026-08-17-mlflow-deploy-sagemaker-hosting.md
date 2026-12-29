@@ -12,12 +12,17 @@ tags:
   - deployment
   - hosting
   - mlops
+article_url: "https://builder.aws.com/content/3HY7JE8pKf9XZh6lBc5tQltp8jX/deploying-mlflow-models-to-amazon-sagemaker-ai-hosting"
+code_url: "https://github.com/pdifranc/mlflow-deploy-on-sagemaker-hosting"
+blurb: "“How do I get an MLflow model behind a SageMaker endpoint?” is the question I've heard most often since managed MLflow launched. Here's the same model deployed three ways."
 ---
 Your best model sits in the MLflow Model Registry with a version number and a signature — and then someone asks: *"Can we get that behind an endpoint?"* With managed MLflow on Amazon SageMaker AI, the distance between "registered in MLflow" and "serving traffic" is much shorter than it used to be. In this post, we walk through the three deployment patterns — with working code for each — and give a clear answer to the question that matters: *which one should I use?*
 
 <!--more-->
 
-**Full text [here](https://builder.aws.com/content/3HY7JE8pKf9XZh6lBc5tQltp8jX/deploying-mlflow-models-to-amazon-sagemaker-ai-hosting), and GitHub repository [here](https://github.com/pdifranc/mlflow-deploy-on-sagemaker-hosting)**
+[Read the full post on AWS Builder Center]({{ page.article_url }}){: .btn .btn--primary}
+[Code on GitHub]({{ page.code_url }}){: .btn .btn--outline}
+{: .post-links}
 
 ![SageMaker Studio Endpoints view showing three endpoints in service, one per deployment pattern: deploy-mlflow-demo-native (MLflow-native), deploy-mlflow-demo-mb (ModelBuilder repack), and deploy-mlflow-demo-is (inference specification)](/images/posts/mlflow-deploy-sagemaker-hosting/deployed-endpoints.png)
 

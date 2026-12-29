@@ -13,12 +13,17 @@ tags:
   - governance
   - cross-account
   - mlops
+article_url: "https://aws.amazon.com/blogs/machine-learning/govern-models-with-mlflow-and-amazon-sagemaker-ai-model-registry-sync-part-2/"
+code_url: "https://github.com/aws-samples/genai-ml-platform-examples/tree/main/operations/sagemaker-mlflow-model-registry-goverance"
+blurb: "Part 1 answers “how does the sync work”. This one is for the platform team that has to make it work across an organization."
 ---
 Larger organizations rarely stop at one account: they run multiple development accounts, a central governance function, and — in regulated environments — a hard rule that development workloads cannot write into production-grade accounts. In this second post, we extend the building blocks from [Part 1](/posts/2026/09/mlflow-model-registry-sync-part-1) to two cross-account governance topologies, show how an approved model moves from the registry to a deployed endpoint through CI/CD, and compare the options so you can pick one.
 
 <!--more-->
 
-**Full text [here](https://aws.amazon.com/blogs/machine-learning/govern-models-with-mlflow-and-amazon-sagemaker-ai-model-registry-sync-part-2/), and GitHub repository [here](https://github.com/aws-samples/genai-ml-platform-examples/tree/main/operations/sagemaker-mlflow-model-registry-goverance)**
+[Read the full post on the AWS Machine Learning Blog]({{ page.article_url }}){: .btn .btn--primary}
+[Code on GitHub]({{ page.code_url }}){: .btn .btn--outline}
+{: .post-links}
 
 ![Architecture: hub-and-spoke central governance — the hub account shares its managed MLflow app with a spoke development account via AWS RAM; a data scientist in the spoke registers a model against the shared app, automatic sync creates the Model Package Group in the hub registry, the hub RAM-shares the group back to the spoke, the governance officer promotes to production in the hub, and an ML engineer deploys via CI/CD to the spoke or a dedicated deployment account](/images/posts/mlflow-model-registry-sync/hub-and-spoke-central.png)
 

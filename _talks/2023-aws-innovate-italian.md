@@ -9,6 +9,7 @@ location: "Online"
 tags:
   - mlops
   - sagemaker
+summary: "End-to-end machine learning workflows on Amazon SageMaker, delivered in Italian to about 200 attendees."
 ---
 
 Delivered an MLOps session as part of the Italian-language track at AWS Innovate, covering end-to-end machine learning workflows on Amazon SageMaker. Also participated in an Ask The Expert panel and live Q&A session. Approximately 200 attendees.
