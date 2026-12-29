@@ -39,7 +39,7 @@ These days the same instinct points at **agentic AI**: my current project is a [
   <div class="focus-card">
     <div class="focus-card__icon"><i class="fas fa-chalkboard-teacher"></i></div>
     <h3 class="focus-card__title">Teach</h3>
-    <p class="focus-card__body">External lecturer at <a class="focus-card__inline" href="https://tiss.tuwien.ac.at/course/courseDetails.xhtml?courseNr=192035">TU Wien</a> on AI &amp; Generative AI, and author of public workshops that AWS field teams run worldwide.</p>
+    <p class="focus-card__body">External lecturer at <a class="focus-card__inline" href="https://tiss.tuwien.ac.at/course/courseDetails.xhtml?courseNr=192035">TU Wien</a> on AI &amp; Generative AI, and co-author of public workshops that AWS field teams run worldwide.</p>
     <a class="focus-card__link focus-card__link--stretched" href="/talks/">Speaking &amp; Teaching &rarr;</a>
   </div>
   <div class="focus-card">

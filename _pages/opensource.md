@@ -44,7 +44,7 @@ Since then the thread has continued: [network isolation for managed MLflow with 
 
 ## Workshops
 
-Two public workshops I authored or co-authored, run by AWS field teams worldwide and delivered to thousands of customers.
+Two public workshops I co-own and co-author, run by AWS field teams worldwide and delivered to thousands of customers.
 
 <div class="oss-grid">
   <div class="oss-card">
@@ -52,7 +52,7 @@ Two public workshops I authored or co-authored, run by AWS field teams worldwide
       <span class="oss-card__repo">aws-samples/amazon-sagemaker-from-idea-to-production</span>
     </div>
     <p class="oss-card__desc"><a class="oss-card__inline" href="https://catalog.workshops.aws/mlops-from-idea-to-production">MLOps from idea to production in six steps</a> — from a notebook to a fully automated CI/CD pipeline, one step at a time.</p>
-    <span class="oss-card__tag">Author</span>
+    <span class="oss-card__tag">Co-owner &amp; co-author</span>
     <a class="oss-card__stretched" href="https://github.com/aws-samples/amazon-sagemaker-from-idea-to-production" aria-label="View repo on GitHub"></a>
   </div>
   <div class="oss-card">
@@ -60,7 +60,7 @@ Two public workshops I authored or co-authored, run by AWS field teams worldwide
       <span class="oss-card__repo">aws-samples/amazon-sagemaker-immersion-day</span>
     </div>
     <p class="oss-card__desc"><a class="oss-card__inline" href="https://sagemaker-immersionday.workshop.aws/">Amazon SageMaker Immersion Day</a> — a hands-on introduction to the SageMaker ML lifecycle, from data preparation to deployment.</p>
-    <span class="oss-card__tag">Co-author</span>
+    <span class="oss-card__tag">Co-owner &amp; co-author</span>
     <a class="oss-card__stretched" href="https://github.com/aws-samples/amazon-sagemaker-immersion-day" aria-label="View repo on GitHub"></a>
   </div>
 </div>
