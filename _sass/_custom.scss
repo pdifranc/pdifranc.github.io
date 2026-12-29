@@ -341,7 +341,7 @@
 .btn--outline {
   background: var(--bg);
   color: var(--text) !important;
-  border: 2px solid var(--accent);
+  border: 2px solid var(--accent) !important;
   border-radius: 8px;
   padding: 0.65em 1.5em;
   font-weight: 600;
@@ -529,6 +529,8 @@
   font-size: 0.8em;
 
   a { margin-right: 1.2em; }
+
+  + .archive__item-excerpt { margin-top: 1em; }
 }
 
 .item__badge {
@@ -554,6 +556,7 @@
 }
 
 /* Latest posts and talk on the homepage */
+.latest-list,
 .page__content .latest-list {
   margin: 0;
   padding: 0;
@@ -561,6 +564,8 @@
 
   li { margin-bottom: 0.9em; }
 }
+
+.archive__subtitle + .latest-list { margin-top: 0.8em; }
 
 .latest-list__meta {
   display: block;

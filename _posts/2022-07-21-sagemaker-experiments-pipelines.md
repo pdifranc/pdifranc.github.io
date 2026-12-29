@@ -9,8 +9,6 @@ header:
 tags:
   - sagemaker
   - mlops
-  - pipelines
-  - experiments
 article_url: "https://aws.amazon.com/blogs/machine-learning/organize-your-machine-learning-journey-with-amazon-sagemaker-experiments-and-amazon-sagemaker-pipelines/"
 code_url: "https://github.com/aws-samples/sagemaker-experiments-and-pipelines"
 blurb: "SageMaker Experiments has since been superseded by managed MLflow. The principle is unchanged: every pipeline execution tracked automatically, no tracking left to discipline."

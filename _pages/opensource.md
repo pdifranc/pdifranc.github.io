@@ -67,18 +67,9 @@ Two public workshops I co-own and co-author, run by AWS field teams worldwide an
 
 ## Current Project: Agentic Developer Portal
 
-My main project right now re-imagines the developer portal: instead of clicking through forms, developers describe their application and an agent bootstraps the infrastructure across AWS accounts according to codified best practices. It's built on [Strands Agents SOPs](https://github.com/strands-agents/agent-sop) — machine-readable runbooks with RFC 2119 keywords, parameterized inputs, and progress tracking. The reference implementation takes a web application from description to production across three AWS accounts (~150 resources, 6 Terraform modules) in under an hour, with a human reviewing the plan and gating production.
+Developers describe their application, and an agent sets up the infrastructure across AWS accounts, with a human reviewing the plan and approving production. It's built on the open-source [Strands Agents SOPs](https://github.com/strands-agents/agent-sop).
 
-<div class="oss-grid">
-  <div class="oss-card">
-    <div class="oss-card__head">
-      <span class="oss-card__repo">strands-agents/agent-sop</span>
-    </div>
-    <p class="oss-card__desc">The open-source framework the project builds on: Standard Operating Procedures as machine-readable runbooks that agents can execute with human oversight. See <a class="oss-card__inline" href="/talks/2026-aws-ai-sdlc-vienna">the talk</a> for the architecture and a walkthrough of the reference implementation.</p>
-    <span class="oss-card__tag">Built on</span>
-    <a class="oss-card__stretched" href="https://github.com/strands-agents/agent-sop" aria-label="View repo on GitHub"></a>
-  </div>
-</div>
+[Read how it works](/agentic-developer-portal/){: .btn .btn--outline}
 
 ## Companion Code
 

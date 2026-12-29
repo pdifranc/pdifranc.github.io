@@ -9,8 +9,7 @@ header:
 tags:
   - sagemaker
   - mlflow
-  - llm
-  - fmeval
+  - generative-ai
 article_url: "https://aws.amazon.com/blogs/machine-learning/track-llm-model-evaluation-using-amazon-sagemaker-managed-mlflow-and-fmeval/"
 code_url: "https://github.com/aws-samples/track-fmeval-evaluation-using-mlflow"
 blurb: "LLM evaluation results tend to live in ad-hoc spreadsheets and notebook outputs. They deserve the same treatment as training metrics: logged, versioned, and comparable."

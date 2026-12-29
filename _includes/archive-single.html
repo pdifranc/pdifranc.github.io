@@ -70,19 +70,12 @@
       {% if post.citation %}
         {{ post.citation }}
       {% endif %}
-      <br>
-      {% if post.link %}
-        <a href="{{ post.link }}"><i class="fas fa-fw fa-link zoom" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if post.paperurl %}
-        <a href="{{ post.paperurl }}"><i class="fas fa-fw fa-file-pdf zoom" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if post.code %}
-        <a href="{{ post.code }}"><i class="fas fa-fw fa-code zoom" aria-hidden="true"></i></a>
-      {% endif %}
-      {% if post.github %}
-        <a href="{{ post.github }}"><i class="fab fa-fw fa-github zoom" aria-hidden="true"></i></a>
-      {% endif %}
+      </p>
+      <p class="item__links">
+        {% if post.link %}<a href="{{ post.link }}"><i class="fas fa-fw fa-link" aria-hidden="true"></i> Publisher page<span class="sr-only">: {{ post.title | escape }}</span></a>{% endif %}
+        {% if post.paperurl %}<a href="{{ post.paperurl }}"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i> PDF<span class="sr-only">: {{ post.title | escape }}</span></a>{% endif %}
+        {% if post.code %}<a href="{{ post.code }}"><i class="fas fa-fw fa-code" aria-hidden="true"></i> Code<span class="sr-only">: {{ post.title | escape }}</span></a>{% endif %}
+        {% if post.github %}<a href="{{ post.github }}"><i class="fab fa-fw fa-github" aria-hidden="true"></i> GitHub<span class="sr-only">: {{ post.title | escape }}</span></a>{% endif %}
       </p>
     {% elsif post.collection == 'posts' and post.date %}
       <p class="page__date"><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> <time datetime="{{ post.date | default: "1900-01-01" | date_to_xmlschema }}">{{ post.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
@@ -100,7 +93,7 @@
       </p>
     {% elsif post.excerpt and site.read_more != 'enabled' %}
     {% capture raw_excerpt %}{{ post.excerpt | markdownify }}{% endcapture %}
-    {% assign clean_excerpt = raw_excerpt | strip_html | strip_newlines | truncate: 300 %}
+    {% assign clean_excerpt = raw_excerpt | strip_html | strip_newlines | truncatewords: 45, "…" %}
     <p class="archive__item-excerpt" itemprop="description">{{ clean_excerpt }}</p>
     {% elsif post.excerpt and site.read_more == 'enabled' %}
       <p class="archive__item-excerpt" itemprop="description">

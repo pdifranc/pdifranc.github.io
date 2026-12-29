@@ -10,7 +10,6 @@ tags:
   - sagemaker
   - mlops
   - dvc
-  - experiments
 article_url: "https://aws.amazon.com/blogs/machine-learning/track-your-ml-experiments-end-to-end-with-data-version-control-and-amazon-sagemaker-experiments/"
 code_url: "https://github.com/aws-samples/amazon-sagemaker-experiments-dvc-demo"
 blurb: "SageMaker Experiments has since been superseded by managed MLflow, but the core idea still applies: version data and code together with experiment metrics."

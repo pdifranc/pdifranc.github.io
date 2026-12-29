@@ -9,7 +9,6 @@ header:
 tags:
   - sagemaker
   - mlflow
-  - model-registry
   - governance
   - mlops
 article_url: "https://aws.amazon.com/blogs/machine-learning/govern-models-with-mlflow-and-amazon-sagemaker-ai-model-registry-sync-part-1/"

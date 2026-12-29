@@ -9,8 +9,6 @@ header:
 tags:
   - sagemaker
   - mlops
-  - modelops
-  - cloudformation
 article_url: "https://aws.amazon.com/blogs/machine-learning/simplify-modelops-with-amazon-sagemaker-ai-projects-using-amazon-s3-based-templates/"
 code_url: "https://github.com/aws-samples/sagemaker-custom-project-templates/tree/main/s3_templates"
 blurb: "Service Catalog was the number-one friction point customers hit when customizing SageMaker Projects. S3-based templates remove that dependency, and they're what I now recommend by default."

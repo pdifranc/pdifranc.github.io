@@ -8,8 +8,6 @@ header:
  og_image: "posts/genai-gateway/architecture.png"
 tags:
   - generative-ai
-  - bedrock
-  - architecture
   - security
 article_url: "https://aws.amazon.com/blogs/machine-learning/create-a-generative-ai-gateway-to-allow-secure-and-compliant-consumption-of-foundation-models/"
 blurb: "When we wrote this in 2023, “LLM gateway” wasn't yet a category. It has since become a standard enterprise pattern."

@@ -1,19 +1,13 @@
 # main links links
 main:
-  - title: "Experience"
-    url: /experience/
-
   - title: "Open Source"
     url: /opensource/
 
   - title: "Writing"
     url: /posts/
 
-  - title: "Speaking & Teaching"
+  - title: "Speaking"
     url: /talks/
 
-  - title: "Publications"
-    url: /publications/
-
-  - title: "CV"
-    url: /cv/
+  - title: "About"
+    url: /about/

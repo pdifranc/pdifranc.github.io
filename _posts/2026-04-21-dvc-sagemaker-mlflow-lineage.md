@@ -11,7 +11,6 @@ tags:
   - mlflow
   - dvc
   - mlops
-  - lineage
 article_url: "https://aws.amazon.com/blogs/machine-learning/end-to-end-lineage-with-dvc-and-amazon-sagemaker-ai-mlflow-apps/"
 code_url: "https://github.com/aws-samples/sample-amazon-sagemaker-mlflow-dvc-lineage"
 blurb: "Most MLOps failures aren't modeling problems. They're lineage, versioning, and access-control problems."

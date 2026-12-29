@@ -9,8 +9,6 @@ header:
 tags:
   - sagemaker
   - mlflow
-  - deployment
-  - hosting
   - mlops
 article_url: "https://builder.aws.com/content/3HY7JE8pKf9XZh6lBc5tQltp8jX/deploying-mlflow-models-to-amazon-sagemaker-ai-hosting"
 code_url: "https://github.com/pdifranc/mlflow-deploy-on-sagemaker-hosting"

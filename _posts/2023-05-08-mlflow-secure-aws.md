@@ -9,8 +9,7 @@ header:
 tags:
   - mlflow
   - sagemaker
-  - apigateway
-  - cognito
+  - security
 article_url: "https://aws.amazon.com/blogs/machine-learning/securing-mlflow-in-aws-fine-grained-access-control-with-aws-native-services/"
 code_url: "https://github.com/aws-samples/sagemaker-studio-mlflow-integration/"
 blurb: "Open-source MLflow has no access control out of the box. Here's how to add it with only AWS-native services, still relevant if you need to self-host."

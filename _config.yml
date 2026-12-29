@@ -27,7 +27,7 @@ atom_feed:
 # SEO Related
 
 # Social Sharing
-og_image                 : profile.png
+og_image                 : social-card.png # 1200x630, also set in _includes/seo.html
 
 
 # Analytics

@@ -9,7 +9,6 @@ header:
 tags:
   - sagemaker
   - mlflow
-  - privatelink
   - security
   - mlops
 article_url: "https://aws.amazon.com/blogs/machine-learning/accelerating-ml-experimentation-with-enhanced-security-aws-privatelink-support-for-amazon-sagemaker-with-mlflow/"

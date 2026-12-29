@@ -6,7 +6,7 @@ author_profile: true
 excerpt: "Academic publications by Paolo Di Francesco in IEEE, ACM, and other venues."
 ---
 
-You can also find my articles on <u><a href="https://scholar.google.at/citations?user=ZpEaqsQAAAAJ">my Google Scholar profile</a>.</u>
+You can also find my papers on [Google Scholar](https://scholar.google.at/citations?user=ZpEaqsQAAAAJ).
 
 {% include base_path %}
 
