@@ -3,7 +3,6 @@ title: Track your ML experiments end to end with Data Version Control and Amazon
 date: 2022-07-14
 permalink: /posts/2022/07/dvc-sagemaker-experiments
 excerpt_separator: <!--more-->
-toc: true
 header:
  teaser: "posts/dvc-sagemaker-experiments/architecture.png"
  og_image: "posts/dvc-sagemaker-experiments/architecture.png"

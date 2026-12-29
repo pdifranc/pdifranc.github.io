@@ -3,7 +3,6 @@ title: Deploying MLflow models to Amazon SageMaker AI Hosting
 date: 2026-08-17
 permalink: /posts/2026/08/mlflow-deploy-sagemaker-hosting
 excerpt_separator: <!--more-->
-toc: true
 header:
  teaser: "posts/mlflow-deploy-sagemaker-hosting/deployed-endpoints.png"
  og_image: "posts/mlflow-deploy-sagemaker-hosting/deployed-endpoints.png"

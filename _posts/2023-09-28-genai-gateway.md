@@ -3,7 +3,6 @@ title: Create a Generative AI Gateway to allow secure and compliant consumption 
 date: 2023-09-28
 permalink: /posts/2023/09/genai-gateway
 excerpt_separator: <!--more-->
-toc: true
 header:
  teaser: "posts/genai-gateway/architecture.png"
  og_image: "posts/genai-gateway/architecture.png"

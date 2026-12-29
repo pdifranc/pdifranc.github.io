@@ -3,7 +3,6 @@ title: End-to-end lineage with DVC and Amazon SageMaker AI MLflow apps
 date: 2026-04-21
 permalink: /posts/2026/04/dvc-sagemaker-mlflow-lineage
 excerpt_separator: <!--more-->
-toc: true
 header:
  teaser: "posts/dvc-sagemaker-mlflow-lineage/architecture.png"
  og_image: "posts/dvc-sagemaker-mlflow-lineage/architecture.png"

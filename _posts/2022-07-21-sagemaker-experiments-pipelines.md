@@ -3,7 +3,6 @@ title: Organize your machine learning journey with Amazon SageMaker Experiments 
 date: 2022-07-21
 permalink: /posts/2022/07/sagemaker-experiments-pipelines
 excerpt_separator: <!--more-->
-toc: true
 header:
  teaser: "posts/sagemaker-experiments-pipelines/pipeline-execution.jpg"
  og_image: "posts/sagemaker-experiments-pipelines/pipeline-execution.jpg"

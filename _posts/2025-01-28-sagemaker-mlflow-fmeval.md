@@ -3,7 +3,6 @@ title: Track LLM model evaluation using Amazon SageMaker managed MLflow and FMEv
 date: 2025-01-28
 permalink: /posts/2025/01/sagemaker-mlflow-fmeval
 excerpt_separator: <!--more-->
-toc: true
 header:
  teaser: "posts/sagemaker-mlflow-fmeval/mlflow-architecture.jpg"
  og_image: "posts/sagemaker-mlflow-fmeval/mlflow-architecture.jpg"

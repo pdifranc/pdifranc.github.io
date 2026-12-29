@@ -3,7 +3,6 @@ title: Simplify ModelOps with Amazon SageMaker AI Projects using Amazon S3-based
 date: 2026-01-30
 permalink: /posts/2026/01/sagemaker-s3-project-templates
 excerpt_separator: <!--more-->
-toc: true
 header:
  teaser: "posts/sagemaker-s3-project-templates/architecture.png"
  og_image: "posts/sagemaker-s3-project-templates/architecture.png"

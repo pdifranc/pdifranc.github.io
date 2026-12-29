@@ -3,7 +3,6 @@ title: "Govern models with MLflow and Amazon SageMaker AI Model Registry sync: P
 date: 2026-09-09
 permalink: /posts/2026/09/mlflow-model-registry-sync-part-2
 excerpt_separator: <!--more-->
-toc: true
 header:
  teaser: "posts/mlflow-model-registry-sync/hub-and-spoke-central.png"
  og_image: "posts/mlflow-model-registry-sync/hub-and-spoke-central.png"
