@@ -11,7 +11,7 @@ redirect_from:
   - /resume
 ---
 
-I'm a Senior Solutions Architect at AWS in Vienna. I work on MLOps, generative AI, and agentic AI, helping teams take machine learning from notebooks to production.
+I'm a Senior Solutions Architect at AWS in Vienna. I help enterprises in highly regulated industries bring machine learning models to production, and I work on MLOps, generative AI, and agentic AI.
 
 [Download my CV (PDF)](/files/pdf/cv_full.pdf){: .btn .btn--primary} [Publications](#publications){: .btn .btn--outline}
 {: .post-links}
@@ -31,7 +31,7 @@ I'm a Senior Solutions Architect at AWS in Vienna. I work on MLOps, generative A
         <span class="timeline__meta">Vienna, Austria · July 2022 – Present</span>
       </summary>
       <div class="timeline__body">
-        <p>My day job is helping customers take machine learning to production — startups, enterprises, public sector, and universities. Most engagements are about MLOps, DevOps, or generative AI: architecture reviews, proofs of concept, and the occasional rescue of a project that grew faster than its foundations.</p>
+        <p>My day job is helping enterprises take machine learning to production. I currently focus on the Austrian market, mainly financial services and manufacturing, and I've worked with customers across EMEA, from startups to public sector and universities. Most engagements are about MLOps, DevOps, or generative AI: architecture reviews, proofs of concept, and the occasional rescue of a project that grew faster than its foundations.</p>
         <p>As of 2026 I've written 10 posts for the <a href="https://aws.amazon.com/blogs/machine-learning/author/frpaolo/">AWS Machine Learning Blog</a>. My early MLflow-on-AWS work — customer POCs, blog posts, and an upstream authentication contribution — led to design discussions with the AWS service team during the development of <a href="https://docs.aws.amazon.com/sagemaker/latest/dg/mlflow.html">managed MLflow on Amazon SageMaker AI</a>, where I brought the customer perspective and lessons from running MLflow on AWS in the field. When customer problems turn out to be tooling problems, I fix them upstream — merged contributions to <a href="https://github.com/mlflow/mlflow/pull/7044">MLflow</a> and the <a href="https://github.com/aws/sagemaker-python-sdk/pull/5525">SageMaker Python SDK</a> (details on the <a href="/opensource/">Open Source</a> page).</p>
         <p>I co-own and co-author two public workshops that AWS field teams deliver worldwide: the <a href="https://sagemaker-immersionday.workshop.aws/">Amazon SageMaker Immersion Day</a> and <a href="https://catalog.workshops.aws/mlops-from-idea-to-production">MLOps: from idea to production in six steps</a>. Thousands of customers have gone through them.</p>
         <p>My main project right now is an <a href="/agentic-developer-portal/">agentic developer portal</a>: developers describe their application, and an agent sets up the infrastructure across AWS accounts. A two-week runbook exercise now takes under an hour, with a human reviewing the plan and approving production.</p>

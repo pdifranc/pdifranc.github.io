@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Senior Solutions Architect at AWS · MLOps & Agentic AI"
-excerpt: "Paolo Di Francesco: Senior Solutions Architect at AWS in Vienna, working on MLOps, agentic AI, and open-source ML tools like MLflow."
+excerpt: "Paolo Di Francesco: Senior Solutions Architect at AWS in Vienna, helping enterprises in highly regulated industries bring machine learning to production."
 author_profile: true
 hero: true
 hide_title: true
@@ -22,7 +22,7 @@ hide_title: true
 
 Open-source MLflow had no access control, and enterprises needed it. So I [built it on AWS-native services](/posts/2023/05/secure-mlflow-aws) and [contributed the client-side SigV4 signing upstream](https://github.com/mlflow/mlflow/pull/7044) to MLflow. The SageMaker service team picked up the thread: the SigV4 work led to the [sagemaker-mlflow plugin](https://github.com/aws/sagemaker-mlflow) that handles authentication in managed MLflow today, and I ended up in the design discussions for what became [managed MLflow on SageMaker AI](https://docs.aws.amazon.com/sagemaker/latest/dg/mlflow.html).
 
-Most of what I've built as a Senior Solutions Architect at [AWS](https://aws.amazon.com/) in Vienna starts the same way, with a customer problem: getting [MLflow](https://github.com/mlflow/mlflow) and [DVC](https://dvc.org/) to run properly on Amazon SageMaker, with the access control, lineage, and versioning production demands.
+Most of what I've built as a Senior Solutions Architect at [AWS](https://aws.amazon.com/) in Vienna starts the same way, with a customer problem: getting [MLflow](https://github.com/mlflow/mlflow) and [DVC](https://dvc.org/) to run properly on Amazon SageMaker, with the access control, lineage, and versioning that highly regulated industries demand.
 
 These days the same instinct points at **agentic AI**: my current project is a [re-imagined developer portal](/agentic-developer-portal/) — describe your application, and an agent bootstraps the infrastructure to best practices.
 
@@ -30,7 +30,7 @@ These days the same instinct points at **agentic AI**: my current project is a [
   <div class="focus-card">
     <div class="focus-card__icon"><i class="fas fa-cube"></i></div>
     <h3 class="focus-card__title">Build</h3>
-    <p class="focus-card__body">Production ML with AWS customers — architecture reviews, proofs of concept, and multi-day hackathons. When the blocker turns out to be the tooling, the fix goes upstream.</p>
+    <p class="focus-card__body">Production ML with enterprises, mainly in financial services and manufacturing. When the blocker turns out to be the tooling, the fix goes upstream.</p>
     <a class="focus-card__link focus-card__link--stretched" href="/about/">About me &rarr;</a>
   </div>
   <div class="focus-card">
