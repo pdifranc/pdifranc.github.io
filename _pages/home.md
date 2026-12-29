@@ -1,7 +1,7 @@
 ---
 permalink: /
-title: "AWS Solutions Architect · MLflow Contributor · MLOps & Agentic AI"
-excerpt: "Paolo Di Francesco — Senior Solutions Architect at AWS in Vienna and MLflow contributor. Open-source ML tools on SageMaker, MLOps, and agentic AI."
+title: "Senior Solutions Architect at AWS · MLOps & Agentic AI"
+excerpt: "Paolo Di Francesco: Senior Solutions Architect at AWS in Vienna, working on MLOps, agentic AI, and open-source ML tools like MLflow."
 author_profile: true
 hero: true
 hide_title: true

@@ -11,7 +11,7 @@ redirect_from:
   - /resume
 ---
 
-I'm a Senior Solutions Architect at AWS in Vienna and an [MLflow contributor](/opensource/). I work on MLOps, generative AI, and agentic AI, helping teams take machine learning from notebooks to production.
+I'm a Senior Solutions Architect at AWS in Vienna. I work on MLOps, generative AI, and agentic AI, helping teams take machine learning from notebooks to production.
 
 [Download my CV (PDF)](/files/pdf/cv_full.pdf){: .btn .btn--primary} [Publications](#publications){: .btn .btn--outline}
 {: .post-links}
